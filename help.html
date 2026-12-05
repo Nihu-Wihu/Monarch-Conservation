@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html class="unlocked">
+  <head>
+    <title>How to Help </title>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Quicksand:wght@500;600;700&family=Space+Mono:wght@700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- link the webpage's stylesheet -->
+    <link rel="stylesheet" href="/style.css" />
+
+    <!-- link the webpage's JavaScript file -->
+    <script src="/script.js" defer></script>
+  </head>
+  <body class="unlocked">
+    <header class="subpage-header">
+      <!-- Horizontal Navigation Bar -->
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="help.html">How to Help</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section class="help-steps-section">
+        <h2>Three Ways to Protect Monarchs</h2>
+
+        <div class="help-grid">
+          <div class="help-card card-orange">
+            <p class="card-number"> </p>
+            <h3>Plant Native Milkweed</h3>
+            <p>
+              Milkweed is the only plant where Monarchs lay eggs and caterpillars feed. Choose milkweed species native to your region to support migration.
+            </p>
+          </div>
+
+          <div class="help-card card-amber">
+            <p class="card-number"> </p>
+            <h3>Go Pesticide-Free</h3>
+            <p>
+              Synthetic herbicides and insecticides wipe out milkweed and poison caterpillars. Switch to natural garden care.
+            </p>
+          </div>
+
+          <div class="help-card card-cyan">
+            <p class="card-number">  </p>
+            <h3>Grow Nectar Flowers</h3>
+            <p>
+              Adult Monarchs need late-blooming nectar plants like goldenrod, asters, and coneflowers to fuel their 3,000-mile journey south for the winter.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="pledge-section" class="pledge-section">
+        <h2>Your Monarch Pledge</h2>
+
+        <div class="pledge-box">
+          <p class="pledge-intro">
+            Add your name and general location below to generate a personalized protection message you can share.
+          </p>
+
+          <div class="input-group">
+            <label for="nameInput">YOUR NAME</label>
+            <input
+              type="text"
+              id="nameInput"
+              placeholder="Enter your name..."
+            />
+          </div>
+
+          <div class="input-group">
+            <label for="cityInput">YOUR REGION OR STATE</label>
+            <input
+              type="text"
+              id="cityInput"
+              placeholder="Enter your region or state..."
+            />
+          </div>
+
+          <button id="pledgeBtn" class="pledge-btn">GENERATE MY PLEDGE</button>
+
+          <p id="pledgeOutput" class="pledge-output"></p>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
